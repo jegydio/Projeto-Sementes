@@ -1,0 +1,42 @@
+{
+  "model": "resnet50",
+  "threshold": 0.5,
+  "created_at": "2026-02-06 11:31:39",
+  "PR_AUC": 0.9630160460891481,
+  "ROC_AUC": 0.9665722642648219,
+  "F1": 0.8947368421052632,
+  "Precision": 0.9357798165137615,
+  "Recall": 0.8571428571428571,
+  "Accuracy": 0.92,
+  "n_test": 300,
+  "pos_test": 119,
+  "pos_rate_test": 0.39666666666666667,
+  "TN": 174,
+  "FP": 7,
+  "FN": 17,
+  "TP": 102,
+  "confusion_matrix": [
+    [
+      174,
+      7
+    ],
+    [
+      17,
+      102
+    ]
+  ],
+  "cv_f1_mean": 0.9022788851736221,
+  "cv_f1_std": 0.018671507713761838,
+  "model_path": "./projeto_imagens/data/models_saved_now/resnet50.keras",
+  "meta": {
+    "img_size": [
+      224,
+      224
+    ],
+    "epochs": 15,
+    "batch_size": 32,
+    "kfolds": 5,
+    "seed": 42
+  },
+  "notes": "baseline"
+}

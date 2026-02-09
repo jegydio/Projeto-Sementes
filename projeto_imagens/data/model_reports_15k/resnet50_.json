@@ -1,0 +1,36 @@
+{
+  "model": "resnet50",
+  "threshold": 0.7247368421052632,
+  "PR_AUC": 0.9608359821226424,
+  "ROC_AUC": 0.9712525923769949,
+  "F1": 0.8839981659789088,
+  "Precision": 0.9034676663542643,
+  "Recall": 0.8653500897666068,
+  "Accuracy": 0.9151860543077439,
+  "n": 2983,
+  "pos": 1114,
+  "pos_rate": 0.37344954743546765,
+  "TN": 1766,
+  "FP": 103,
+  "FN": 150,
+  "TP": 964,
+  "confusion_matrix": [
+    [
+      1766,
+      103
+    ],
+    [
+      150,
+      964
+    ]
+  ],
+  "notes": "tuned_15k_warmup+finetune",
+  "EPOCHS_WARMUP": 6,
+  "EPOCHS_FINETUNE": 10,
+  "LR_WARMUP": 0.001,
+  "LR_FINETUNE": 1e-05,
+  "UNFREEZE_LAST_N": 40,
+  "BATCH_SIZE": 32,
+  "VAL_FRAC": 0.15,
+  "timestamp": "2026-02-07 14:17:44"
+}

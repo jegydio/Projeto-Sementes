@@ -1,0 +1,36 @@
+{
+  "model": "convnext_tiny",
+  "threshold": 0.8303508771929825,
+  "PR_AUC": 0.9708643274052755,
+  "ROC_AUC": 0.9783349807354811,
+  "F1": 0.9053991693585602,
+  "Precision": 0.9316239316239316,
+  "Recall": 0.8806104129263914,
+  "Accuracy": 0.9312772376801878,
+  "n": 2983,
+  "pos": 1114,
+  "pos_rate": 0.37344954743546765,
+  "TN": 1797,
+  "FP": 72,
+  "FN": 133,
+  "TP": 981,
+  "confusion_matrix": [
+    [
+      1797,
+      72
+    ],
+    [
+      133,
+      981
+    ]
+  ],
+  "notes": "tuned_15k_warmup+finetune",
+  "EPOCHS_WARMUP": 10,
+  "EPOCHS_FINETUNE": 20,
+  "LR_WARMUP": 0.001,
+  "LR_FINETUNE": 1e-05,
+  "UNFREEZE_LAST_N": 40,
+  "BATCH_SIZE": 32,
+  "VAL_FRAC": 0.15,
+  "timestamp": "2026-02-08 18:57:57"
+}

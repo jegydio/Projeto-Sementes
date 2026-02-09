@@ -1,0 +1,42 @@
+{
+  "model": "convnext_tiny",
+  "threshold": 0.5,
+  "created_at": "2026-02-06 11:31:39",
+  "PR_AUC": 0.9414597149187433,
+  "ROC_AUC": 0.9426157203212776,
+  "F1": 0.8558139534883721,
+  "Precision": 0.9583333333333334,
+  "Recall": 0.773109243697479,
+  "Accuracy": 0.8966666666666666,
+  "n_test": 300,
+  "pos_test": 119,
+  "pos_rate_test": 0.39666666666666667,
+  "TN": 177,
+  "FP": 4,
+  "FN": 27,
+  "TP": 92,
+  "confusion_matrix": [
+    [
+      177,
+      4
+    ],
+    [
+      27,
+      92
+    ]
+  ],
+  "cv_f1_mean": 0.8569294416795845,
+  "cv_f1_std": 0.05094284519035254,
+  "model_path": "./projeto_imagens/data/models_saved_now/convnext_tiny.keras",
+  "meta": {
+    "img_size": [
+      224,
+      224
+    ],
+    "epochs": 15,
+    "batch_size": 32,
+    "kfolds": 5,
+    "seed": 42
+  },
+  "notes": "convnext tiny"
+}

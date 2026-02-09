@@ -1,0 +1,36 @@
+{
+  "model": "effnetb0",
+  "threshold": 0.5233333333333333,
+  "PR_AUC": 0.9502784717423618,
+  "ROC_AUC": 0.9611419618782497,
+  "F1": 0.8675555555555555,
+  "Precision": 0.8591549295774648,
+  "Recall": 0.8761220825852782,
+  "Accuracy": 0.9001005698960778,
+  "n": 2983,
+  "pos": 1114,
+  "pos_rate": 0.37344954743546765,
+  "TN": 1709,
+  "FP": 160,
+  "FN": 138,
+  "TP": 976,
+  "confusion_matrix": [
+    [
+      1709,
+      160
+    ],
+    [
+      138,
+      976
+    ]
+  ],
+  "notes": "tuned_15k_warmup+finetune",
+  "EPOCHS_WARMUP": 6,
+  "EPOCHS_FINETUNE": 10,
+  "LR_WARMUP": 0.001,
+  "LR_FINETUNE": 1e-05,
+  "UNFREEZE_LAST_N": 40,
+  "BATCH_SIZE": 32,
+  "VAL_FRAC": 0.15,
+  "timestamp": "2026-02-07 14:35:54"
+}
